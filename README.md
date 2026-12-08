@@ -1,8 +1,5 @@
 ## Exp 8: Reproducing an Image Using Prompts for Image Generation
 
-# Date :
-# Reg. No. 
-
 ## Aim:
 To demonstrate the ability of text-to-image generation tools to reproduce an existing image by crafting precise prompts. The goal is to identify key elements within the image and use these details to generate an image as close as possible to the original.
 
@@ -53,3 +50,6 @@ By using detailed and well-crafted prompts, text-to-image generation models can 
 
 
 ## IMAGES: (CHOOSE ANY TWO BELOW AND REPRODUCE)
+
+<img width="1536" height="1024" alt="AI Image Generation Similarity Report" src="https://github.com/user-attachments/assets/1f10a1b6-7fc4-4a04-9b50-58c3c4421d89" />
+
